@@ -25,5 +25,11 @@ build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 [/home/amr/Documentos/CQF-CRMdeSuporte/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
+[/home/amr/Documentos/CQF-CRMdeSuporte/Styles/Buttons.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
 [/home/amr/Documentos/CQF-CRMdeSuporte/Views/ClienteView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF-CRMdeSuporte/Views/LayoutView.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

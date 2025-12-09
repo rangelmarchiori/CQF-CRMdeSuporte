@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CQF-CRMdeSuporte")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9b0769cee7fa92d9000bd294824bfaf34b4612b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a78bdc129d0adb00bcfc95439889f69f62c4cd2e")]
 [assembly: System.Reflection.AssemblyProductAttribute("CQF-CRMdeSuporte")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CQF-CRMdeSuporte")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
