@@ -1,0 +1,31 @@
+<Styles xmlns="https://github.com/avaloniaui">
+    <Style Selector="Button.primary">
+        <Setter Property="Background" Value="#0d6efd"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Padding" Value="10 5"/>
+        <Setter Property="CornerRadius" Value="5"/>
+    </Style>
+
+    <Style Selector="Button.secondary">
+        <Setter Property="Background" Value="#6c757d"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Padding" Value="10 5"/>
+        <Setter Property="CornerRadius" Value="5"/>
+    </Style>
+
+    <Style Selector="Button.danger">
+        <Setter Property="Background" Value="#dc3545"/>
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="Padding" Value="10 5"/>
+        <Setter Property="CornerRadius" Value="5"/>
+    </Style>
+
+    <Style Selector="Button.outline-primary">
+        <Setter Property="BorderBrush" Value="#0d6efd"/>
+        <Setter Property="Foreground" Value="#0d6efd"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Background" Value="Transparent"/>
+        <Setter Property="Padding" Value="10 5"/>
+        <Setter Property="CornerRadius" Value="5"/>
+    </Style>
+</Styles>

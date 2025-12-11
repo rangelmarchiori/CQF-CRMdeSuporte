@@ -1,0 +1,104 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/amr/Documentos/CQF_CRMdeSuporte/CQF_CRMdeSuporte.csproj": {}
+  },
+  "projects": {
+    "/home/amr/Documentos/CQF_CRMdeSuporte/CQF_CRMdeSuporte.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/amr/Documentos/CQF_CRMdeSuporte/CQF_CRMdeSuporte.csproj",
+        "projectName": "CQF_CRMdeSuporte",
+        "projectPath": "/home/amr/Documentos/CQF_CRMdeSuporte/CQF_CRMdeSuporte.csproj",
+        "packagesPath": "/home/amr/.nuget/packages/",
+        "outputPath": "/home/amr/Documentos/CQF_CRMdeSuporte/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/amr/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
+            "Avalonia.Controls.DataGrid": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
+            "Avalonia.Desktop": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
+            "Avalonia.Diagnostics": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
+            "Avalonia.Fonts.Inter": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
+            "Avalonia.ReactiveUI": {
+              "target": "Package",
+              "version": "[11.3.8, )"
+            },
+            "Avalonia.Themes.Fluent": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[10.0.0, )"
+            },
+            "ReactiveUI": {
+              "target": "Package",
+              "version": "[22.3.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.416/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

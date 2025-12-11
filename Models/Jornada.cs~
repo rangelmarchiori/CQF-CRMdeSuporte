@@ -1,0 +1,11 @@
+namespace CQF_CRMdeSuporte.Models
+{
+    public class Jornada
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; }
+
+        // Relação hasMany: Jornada -> Muitas Etapas
+        public List<Etapa> Etapas { get; set; } = new();
+    }
+}

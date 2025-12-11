@@ -1,0 +1,42 @@
+<UserControl
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="CQF_CRMdeSuporte.Views.LayoutView">
+
+    <DockPanel>
+
+        <!-- NAVBAR -->
+        <Border Background="#F8F9FA" DockPanel.Dock="Top" Padding="10">
+            <DockPanel>
+
+                <!-- Logo -->
+                <Image Source="avares://CQF_CRMdeSuporte/Assets/cqf.png"
+                       Height="40"
+                       Margin="0,0,20,0"/>
+
+                <!-- Menu -->
+                <StackPanel Orientation="Horizontal" Spacing="20">
+                    <Button Content="Clientes"/>
+                    <Button Content="Jornadas"/>
+                    <Button Content="Atividades"/>
+                    <Button Content="Etiquetas"/>
+                    <Button Content="Plano"/>
+                </StackPanel>
+
+            </DockPanel>
+        </Border>
+
+        <!-- CONTEÚDO DAS TELAS -->
+        <Border
+            Margin="20"
+            Background="White"
+            CornerRadius="6"
+            Padding="20"
+            Classes="content-container">
+
+            <ContentPresenter x:Name="Body"/>
+
+        </Border>
+
+    </DockPanel>
+</UserControl>

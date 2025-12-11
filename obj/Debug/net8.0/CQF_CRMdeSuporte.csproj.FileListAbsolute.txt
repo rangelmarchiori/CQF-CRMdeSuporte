@@ -1,0 +1,8 @@
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/CQF_CRMdeSuporte.csproj.AssemblyReference.cache
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/Avalonia/Resources.Inputs.cache
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/Avalonia/resources
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/CQF_CRMdeSuporte.GeneratedMSBuildEditorConfig.editorconfig
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/CQF_CRMdeSuporte.AssemblyInfoInputs.cache
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/CQF_CRMdeSuporte.AssemblyInfo.cs
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/CQF_CRMdeSuporte.csproj.CoreCompileInputs.cache
+/home/amr/Documentos/CQF_CRMdeSuporte/obj/Debug/net8.0/CQF_CRMdeSuporte.sourcelink.json

@@ -1,0 +1,33 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:CQF_CRMdeSuporte.ViewModels">
+    <UserControl.DataContext>
+        <vm:EtapaIndexViewModel/>
+    </UserControl.DataContext>
+
+    <StackPanel Margin="10" Spacing="10">
+        <TextBlock Text="{Binding Titulo}" FontSize="20"/>
+        <StackPanel Orientation="Horizontal" Spacing="5">
+            <Button Content="Voltar para jornadas" Click="Voltar_Click"/>
+            <Button Content="Nova Etapa" Click="NovaEtapa_Click"/>
+        </StackPanel>
+
+        <DataGrid Items="{Binding Etapas}" AutoGenerateColumns="False" CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Nome das Etapas" Binding="{Binding Nome}"/>
+                <DataGridTemplateColumn Header="Ação">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" Spacing="5">
+                                <Button Content="Atividades da etapa" Click="VerAtividades_Click"/>
+                                <Button Content="Editar" Click="Editar_Click"/>
+                                <Button Content="Deletar" Click="Deletar_Click"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </StackPanel>
+</UserControl>
+

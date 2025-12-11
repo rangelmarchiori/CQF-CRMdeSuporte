@@ -1,0 +1,37 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:CQF_CRMdeSuporte.ViewModels">
+    <UserControl.DataContext>
+        <vm:ClienteShowViewModel/>
+    </UserControl.DataContext>
+
+    <StackPanel Margin="10" Spacing="10">
+        <TextBlock Text="{Binding Cliente.Nome}" FontSize="20"/>
+        <TextBlock Text="Histórico completo:" FontWeight="Bold"/>
+        <DataGrid Items="{Binding EtapasHistorico}" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Jornada" Binding="{Binding Jornada.Nome}"/>
+                <DataGridTextColumn Header="Etapa" Binding="{Binding Nome}"/>
+                <DataGridTextColumn Header="Inicio" Binding="{Binding DataInicio}"/>
+                <DataGridTemplateColumn Header="Ação">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <Button Content="Concluir etapa"
+                                    IsEnabled="{Binding IsEtapaAtual}"
+                                    Command="{Binding DataContext.ConcluirEtapaCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+                                    CommandParameter="{Binding}"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <TextBlock Text="Atividades" FontWeight="Bold"/>
+        <DataGrid Items="{Binding Cliente.Atividades}" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Atividade" Binding="{Binding Nome}"/>
+                <DataGridCheckBoxColumn Header="Concluída" Binding="{Binding Status}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </StackPanel>
+</UserControl>

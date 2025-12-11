@@ -1,0 +1,18 @@
+namespace CRM.Models
+{
+    public class Etapa
+    {
+        public int Id { get; set; }
+        public string Nome { get; set; }
+        public int JornadaId { get; set; }
+
+        // Relação 1 Etapa → 1 Jornada
+        public Jornada Jornada { get; set; }
+
+        // Relação 1 Etapa → muitas Atividades
+        public List<Atividade> Atividades { get; set; } = new();
+
+        // Relação N:N com Cliente
+        public List<Cliente> Clientes { get; set; } = new();
+    }
+}

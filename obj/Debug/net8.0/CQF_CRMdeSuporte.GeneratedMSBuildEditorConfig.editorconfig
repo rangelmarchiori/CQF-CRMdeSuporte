@@ -1,0 +1,71 @@
+is_global = true
+build_property.AvaloniaNameGeneratorIsEnabled = true
+build_property.AvaloniaNameGeneratorBehavior = InitializeComponent
+build_property.AvaloniaNameGeneratorDefaultFieldModifier = internal
+build_property.AvaloniaNameGeneratorFilterByPath = *
+build_property.AvaloniaNameGeneratorFilterByNamespace = *
+build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassName
+build_property.AvaloniaNameGeneratorAttachDevTools = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = CQF_CRMdeSuporte
+build_property.ProjectDir = /home/amr/Documentos/CQF_CRMdeSuporte/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/App.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/MainWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Styles/Buttons.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/AtividadeCreateView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/AtividadeEditView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/AtividadeIndexView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/ClienteCreateView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/ClienteEditView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/ClienteIndexView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/ClienteShowView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/EtapaCreateView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/EtapaEditView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/EtapaIndexView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/JornadaCreateView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/JornadaEditView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/JornadaIndexView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[/home/amr/Documentos/CQF_CRMdeSuporte/Views/LayoutView.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
